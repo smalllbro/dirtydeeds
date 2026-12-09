@@ -1,0 +1,26 @@
+{
+  "name": "year-in-tabs",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Spotify Wrapped for your browsing history — 100% client-side, zero uploads, GitHub Pages ready.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.11",
+    "sql.js": "^1.11.0"
+  },
+  "devDependencies": {
+    "@fontsource/instrument-serif": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@fontsource/space-grotesk": "^5.1.0",
+    "@types/sql.js": "^1.4.9",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
